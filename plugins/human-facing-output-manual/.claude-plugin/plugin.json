@@ -1,6 +1,6 @@
 {
   "name": "human-facing-output-manual",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "human-facing-output の手動呼び出し版。自動では読み込まれず、/human-facing-output-manual:human-facing-output で呼んだときだけ使う",
   "author": {
     "name": "kongyo2",
